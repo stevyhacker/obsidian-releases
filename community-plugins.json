@@ -76501,5 +76501,12 @@
     "author": "saki",
     "description": "Synchronize your vault with any Microsoft OneDrive folder on mobile and desktop using QuickXorHash and device code authentication. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jvjjjj/onedrive-quick-sync"
+  },
+  {
+    "id": "lokalbot",
+    "name": "LokalBot",
+    "author": "Stevan Bogosavljević",
+    "description": "Search, sync, and ask your local LokalBot meeting notes, transcripts, and action items with zero cloud uploads.",
+    "repo": "stevyhacker/obsidian-lokalbot"
   }
 ]
